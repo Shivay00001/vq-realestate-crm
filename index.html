@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PropDesk — Real Estate CRM</title>
+<meta name="description" content="PropDesk — a simple, offline-first Real Estate CRM: listings, lead capture, speed-to-lead, deal pipeline, site visits and follow-up discipline.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app">
+  <aside id="sidebar">
+    <div class="brand">
+      <div class="brand-mark">P</div>
+      <div class="brand-name">PropDesk<small>Real Estate CRM</small></div>
+    </div>
+    <nav id="nav"></nav>
+    <div class="sidebar-foot">
+      <div class="agent-pill" id="agent-pill" title="Active agent"></div>
+      <button class="btn ghost small" id="quick-add-lead">+ Quick Lead</button>
+    </div>
+  </aside>
+  <div id="main">
+    <header id="topbar">
+      <div class="topbar-left">
+        <h1 id="view-title">Dashboard</h1>
+        <p id="view-sub"></p>
+      </div>
+      <div class="topbar-right">
+        <button class="btn primary" id="topbar-add">+ Add Lead</button>
+      </div>
+    </header>
+    <main id="view"></main>
+  </div>
+</div>
+<div id="drawer-root"></div>
+<div id="modal-root"></div>
+<div id="toast-root"></div>
+<script src="app.js"></script>
+</body>
+</html>
