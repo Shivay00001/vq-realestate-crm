@@ -1,5 +1,7 @@
 # PropDesk — Real Estate CRM
 
+Built by [VisionQuantech](https://visionquantech.com) — AI agents, apps & tools for small businesses.
+
 A simple, offline-first Real Estate CRM for solo agents and small teams — modeled on
 **Follow Up Boss**: speed-to-lead discipline, source-tagged lead capture, a visual deal
 pipeline, site-visit scheduling and stage-based follow-up sequences.
